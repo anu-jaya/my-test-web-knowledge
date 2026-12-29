@@ -1,4 +1,4 @@
-# Index
+# MY Knowledge Notes
 
 **Summary**: Table of contents of all the notes pages.
 
