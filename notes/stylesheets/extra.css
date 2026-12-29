@@ -1,0 +1,107 @@
+/* Site look: deep navy, teal and sky blue on a pale grey page. */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap");
+
+:root {
+  --kb-navy: #003049;
+  --kb-teal: #0297a6;
+  --kb-teal-dark: #01707c;
+  --kb-sky: #46bbd4;
+  --kb-orange: #e86933;
+  --kb-radius: 0.8rem;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--kb-navy);
+  --md-primary-fg-color--light: #0a4a6b;
+  --md-primary-fg-color--dark: #00202f;
+  --md-accent-fg-color: #b8481a;
+  --md-typeset-a-color: var(--kb-teal-dark);
+  --md-default-fg-color: #003049;
+  --md-default-fg-color--light: #4a6473;
+  --md-default-bg-color: #f2f5f6;
+  --kb-card: #ffffff;
+  --kb-line: #d9e2e6;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #00202f;
+  --md-primary-fg-color--dark: #001722;
+  --md-accent-fg-color: #ff9a6b;
+  --md-typeset-a-color: #6fd0e4;
+  --md-default-bg-color: #00263a;
+  --md-default-fg-color: #e8f1f4;
+  --md-default-fg-color--light: #a9c0ca;
+  --kb-card: #06364f;
+  --kb-line: #17506d;
+}
+
+/* Header, tabs and footer */
+.md-header, .md-tabs { background-color: var(--md-primary-fg-color); }
+.md-header__title, .md-typeset h1, .md-typeset h2, .md-typeset h3 {
+  font-family: "Sora", var(--md-text-font-family), sans-serif;
+}
+.md-tabs { border-bottom: 3px solid var(--kb-teal); }
+.md-footer, .md-footer-meta { background-color: #003049; }
+.md-search__form { border-radius: 2rem; }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form { border-radius: 0.8rem 0.8rem 0 0; }
+
+/* Page title band */
+.md-typeset h1 {
+  margin: 0 0 1.2rem;
+  padding: 1.8rem 1.6rem;
+  border-radius: var(--kb-radius);
+  background: linear-gradient(115deg, #003049 0%, #01566b 60%, #017884 100%);
+  color: #ffffff;
+  font-size: 1.9rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.md-typeset h1 .headerlink { color: rgba(255, 255, 255, 0.7); }
+
+/* The edit button sits on the title band */
+.md-content__button { position: relative; z-index: 1; margin: 0.6rem 0.8rem 0 0; color: #ffffff !important; }
+
+.md-typeset h2 { margin-top: 2rem; font-weight: 500; font-size: 1.35rem; color: var(--md-default-fg-color); }
+.md-typeset h2::after {
+  content: "";
+  display: block;
+  width: 2.4rem;
+  height: 3px;
+  margin-top: 0.4rem;
+  border-radius: 2px;
+  background: var(--kb-orange);
+}
+.md-typeset h3 { font-weight: 500; font-size: 1rem; }
+.md-typeset hr { border-bottom-color: var(--kb-line); }
+
+/* Notes as cards: Latest Finds, the topic list, and entries on topic pages */
+.md-typeset #latest-finds + ul,
+.md-typeset #topics ~ ul,
+.md-typeset hr + ul { margin: 0; padding: 0; list-style: none; }
+
+.md-typeset #latest-finds + ul > li,
+.md-typeset #topics ~ ul > li,
+.md-typeset hr + ul > li {
+  margin: 0 0 0.8rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--kb-line);
+  border-radius: var(--kb-radius);
+  background: var(--kb-card);
+  margin-left: 0 !important; /* the theme indents list items */
+  overflow-wrap: anywhere;
+}
+.md-typeset #latest-finds + ul > li > a:first-child,
+.md-typeset #topics ~ ul > li > a:first-child,
+.md-typeset hr + ul > li > a:first-child { font-weight: 600; }
+
+.md-typeset #topics ~ ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.8rem;
+}
+.md-typeset #topics ~ ul > li { margin: 0; border-top: 3px solid var(--kb-teal); }
+
+/* Side menu */
+.md-nav__link--active { font-weight: 600; }
+
+.md-top { border-radius: 2rem; }
