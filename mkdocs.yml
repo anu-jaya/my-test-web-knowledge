@@ -66,4 +66,5 @@ nav:
     - Data: Data.md
     - Embeddings: Embeddings.md
     - Python: Python.md
+    - SQL: SQL.md
     - Changelog: log.md
