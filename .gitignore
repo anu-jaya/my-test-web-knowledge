@@ -1,0 +1,19 @@
+# Ingestion-pipeline source clippings — never tracked
+processed/
+
+# Unprocessed notes - kept on this computer only
+raw/
+
+# MkDocs build output
+site/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode/cache
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
